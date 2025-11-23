@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "128218293921",
+    "project_id": "jenius-3d591",
+    "storage_bucket": "jenius-3d591.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128218293921:android:6bba598c62dda1b6e7b2e0",
+        "android_client_info": {
+          "package_name": "com.jenius.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpXmk9ZxR1ZtiK_5ZwuWh5Sq3VnKqqx8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

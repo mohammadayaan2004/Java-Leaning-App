@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+    <LinearLayout
+        android:id="@+id/imageContainer"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:layout_width="280dp"
+        android:layout_height="300dp"
+        android:background="@drawable/rounded_edittext"
+        android:elevation="12dp">
+        <ImageView
+            android:id="@+id/centerImage"
+            android:layout_width="270dp"
+            android:layout_height="290dp"
+            android:src="@drawable/app_logo"
+            android:contentDescription="Centered Image"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true" />
+    </LinearLayout>
+</RelativeLayout>

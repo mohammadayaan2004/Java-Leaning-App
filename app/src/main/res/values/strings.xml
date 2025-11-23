@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">Jenius</string>
+    <string name="app_title">Welcome to Jenius</string>
+    <string name="learn_button">LEARN</string>
+    <string name="java_ide_button">JAVA IDE</string>
+    <string name="ai_query_button">AI QUERY</string>
+    <string name="quiz_button">QUIZ</string>
+    <string name="ai_assistant_icon">AI Assistant Icon</string>
+    <string name="ai_coding_assistant">AI Coding Assistant</string>
+    <string name="ai_helper_subtitle">Always here to help</string>
+    <string name="ai_avatar_icon">AI Assistant Avatar</string>
+    <string name="welcome_message">Hello! I\'m your Java coding assistant. Ask me anything about Java programming!</string>
+    <string name="ask_hint">Ask me anything about coding...</string>
+    <string name="send_button_desc">Send message</string>
+    <string-array name="java_topics">
+        <item>Java Basics</item>
+        <item>Variables &amp; Data Types</item>
+        <item>Operators &amp; Expressions</item>
+        <item>Control Flow (if/else, loops)</item>
+        <item>Methods &amp; Functions</item>
+        <item>Arrays</item>
+        <item>OOP Concepts</item>
+        <item>Classes &amp; Objects</item>
+        <item>Inheritance</item>
+        <item>Polymorphism</item>
+        <item>Encapsulation</item>
+        <item>Abstraction</item>
+        <item>Interfaces</item>
+        <item>Abstract Classes</item>
+        <item>Exception Handling</item>
+        <item>Try-Catch Blocks</item>
+        <item>Collections Framework</item>
+        <item>ArrayList</item>
+        <item>HashMap</item>
+        <item>Set &amp; HashSet</item>
+        <item>Multithreading</item>
+        <item>Synchronization</item>
+        <item>Lambda Expressions</item>
+        <item>Streams API</item>
+        <item>File I/O</item>
+        <item>String Manipulation</item>
+        <item>Generics</item>
+        <item>Annotations</item>
+        <item>Reflection</item>
+        <item>Design Patterns</item>
+    </string-array>
+    <string-array name="difficulty_levels">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+</resources>
