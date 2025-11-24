@@ -14,9 +14,9 @@ import java.util.ArrayList;
 import java.util.List;
 public class GeminiService {
     private static GeminiService instance;
-    private static final String GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent";
+    private static final String GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";
     private static final MediaType JSON = MediaType.get("application/json; charset=utf-8");
-    private static final String API_KEY = "AIzaSyBkuyjEclpnTu3aZW9zVctCOlCnmNkVYBo";
+    private static final String API_KEY = "    AIzaSyCDj48aEpmZhmBRAnnArq7eQeEViYVaXaA";
     private static final String SYSTEM_PROMPT = "You are an expert Java programming assistant. " +
             "Provide SHORT, CONCISE, and MEANINGFUL answers in 3-5 lines maximum. " +
             "Focus on key points only. Use bullet points when helpful. " +
@@ -152,7 +152,6 @@ public class GeminiService {
                             "• Debugging code\n" +
                             "• Completing code snippets\n" +
                             "• Explaining Java concepts\n" +
-                            "• LeetCode and GFG problem solutions\n\n" +
                             "To enable full AI features, check your Gemini API quota at: https://console.cloud.google.com";
                 }
             }

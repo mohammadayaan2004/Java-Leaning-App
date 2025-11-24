@@ -164,7 +164,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="1.0.0"
+                            android:text="1.0.5"
                             android:textSize="14sp"
                             android:textColor="#6A5C7A" />
                     </LinearLayout>
@@ -200,4 +200,4 @@
             </androidx.cardview.widget.CardView>
         </LinearLayout>
     </ScrollView>
-</androidx.coordinatorlayout.widget.CoordinatorLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

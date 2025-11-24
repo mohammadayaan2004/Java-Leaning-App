@@ -165,19 +165,6 @@
                 android:padding="16dp"
                 android:layout_marginTop="16dp"
                 android:minHeight="56dp" />
-            <Button
-                android:id="@+id/btnReviewLastQuiz"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Review Last Quiz"
-                android:textSize="16sp"
-                android:textStyle="bold"
-                android:textColor="#FFFFFF"
-                android:background="@drawable/btn_style_blue"
-                android:padding="16dp"
-                android:layout_marginTop="12dp"
-                android:minHeight="56dp"
-                android:visibility="gone" />
             <ProgressBar
                 android:id="@+id/progressBar"
                 android:layout_width="wrap_content"

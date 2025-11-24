@@ -14,7 +14,7 @@ public class QuizSelectionActivity extends AppCompatActivity {
     private Spinner spinnerTopic, spinnerDifficulty;
     private SeekBar seekBarQuestions;
     private TextView tvQuestionCount, tvLoading;
-    private Button btnStartQuiz, btnReviewLastQuiz;
+    private Button btnStartQuiz;
     private ProgressBar progressBar;
     private int numQuestions = 5;
     @Override
@@ -31,7 +31,6 @@ public class QuizSelectionActivity extends AppCompatActivity {
         seekBarQuestions = findViewById(R.id.seekBarQuestions);
         tvQuestionCount = findViewById(R.id.tvQuestionCount);
         btnStartQuiz = findViewById(R.id.btnStartQuiz);
-        btnReviewLastQuiz = findViewById(R.id.btnReviewLastQuiz);
         progressBar = findViewById(R.id.progressBar);
         tvLoading = findViewById(R.id.tvLoading);
         ArrayAdapter<CharSequence> topicAdapter = ArrayAdapter.createFromResource(
@@ -82,19 +81,14 @@ public class QuizSelectionActivity extends AppCompatActivity {
                         }
                     });
         });
-        btnReviewLastQuiz.setOnClickListener(v -> {
-            Intent intent = new Intent(QuizSelectionActivity.this, ReviewActivity.class);
-            startActivity(intent);
-        });
-    }
-    @Override
-    protected void onResume() {
-        super.onResume();
-        if (ResultDataHolder.getInstance().getResults() != null && 
-            !ResultDataHolder.getInstance().getResults().isEmpty()) {
-            btnReviewLastQuiz.setVisibility(View.VISIBLE);
-        } else {
-            btnReviewLastQuiz.setVisibility(View.GONE);
-        }
     }
 }
+//Your flow is likely:
+//
+//1️⃣ Generate questions in Activity A
+//2️⃣ Start QuizActivity (Activity B)
+//3️⃣ Show questions
+//4️⃣ Move to ResultActivity (Activity C)
+//👉 This class stores your quiz questions in memory
+//👉 It allows all Activities to access the same question list
+//👉 It is a Singleton (only one object exists)

@@ -10,4 +10,15 @@ object FileUtils {
         val file = File(context.filesDir, "MyJavaCode.java")
         return if (file.exists()) file.readText() else ""
     }
-}
+}
+//If your app has a code editor, the user may:
+//
+//write some Java code
+//
+//close the app
+//
+//open app again
+//
+//you want to restore the last written code
+//
+//This utility makes that possible.

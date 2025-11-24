@@ -30,11 +30,12 @@ public class LoginActivity extends AppCompatActivity {
         register = findViewById(R.id.register);
         rememberMe = findViewById(R.id.rememberMe);
         loadSavedCredentials();
+
         loginBtn.setOnClickListener(v -> {
             String userEmail = email.getText().toString().trim();
             String userPass = password.getText().toString().trim();
             if (userEmail.isEmpty() || userPass.isEmpty()) {
-                Toast.makeText(this, "Saare fields bharo please", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Fill all fields please", Toast.LENGTH_SHORT).show();
                 return;
             }
             mAuth.signInWithEmailAndPassword(userEmail, userPass)
@@ -83,4 +84,4 @@ public class LoginActivity extends AppCompatActivity {
         editor.remove(KEY_REMEMBER);
         editor.apply();
     }
-}
+}

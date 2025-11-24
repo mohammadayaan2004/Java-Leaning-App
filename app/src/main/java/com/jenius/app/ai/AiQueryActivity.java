@@ -1,30 +1,17 @@
 package com.jenius.app.ai;
 import com.jenius.app.R;
-import android.content.ClipData;
-import android.content.ClipboardManager;
-import android.content.Context;
+import android.content.*;//Gives access to system services
+import android.content.ClipboardManager; //to copy text
 import android.os.Bundle;
-import android.text.Editable;
-import android.text.SpannableString;
-import android.text.TextWatcher;
-import android.view.Gravity;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.Button;
-import android.widget.EditText;
-import android.widget.ImageButton;
-import android.widget.ImageView;
-import android.widget.LinearLayout;
-import android.widget.ScrollView;
-import android.widget.TextView;
-import android.widget.Toast;
+import android.text.*;//For formatting AI messages & detecting text changes
+import android.view.*;//start end center
+import android.widget.*;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.content.ContextCompat;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Set;
+import androidx.core.content.ContextCompat;//for safe resource access
+import java.util.*;
+
 public class AiQueryActivity extends AppCompatActivity {
-    private LinearLayout chatContainer;
+    private LinearLayout chatContainer;//display
     private LinearLayout quickCommandsContainer;
     private LinearLayout historyContainer;
     private LinearLayout historySection;
@@ -44,6 +31,11 @@ public class AiQueryActivity extends AppCompatActivity {
                     android.view.View.SYSTEM_UI_FLAG_LAYOUT_STABLE
                     | android.view.View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN);
         }
+        //if (SDK version >= 21) {
+        //    Make my screen fullscreen
+        //    Allow layout to extend behind the status bar
+        //    Keep layout stable
+        //}
         chatContainer = findViewById(R.id.chatContainer);
         quickCommandsContainer = findViewById(R.id.quickCommandsContainer);
         historyContainer = findViewById(R.id.historyContainer);
@@ -265,4 +257,20 @@ public class AiQueryActivity extends AppCompatActivity {
     private void scrollToBottom() {
         scrollView.post(() -> scrollView.fullScroll(ScrollView.FOCUS_DOWN));
     }
-}
+}
+//| Variable                 | Type         | Why declared                 | From library                  |
+//| ------------------------ | ------------ | ---------------------------- | ----------------------------- |
+//| `chatContainer`          | LinearLayout | Holds messages               | `android.widget.LinearLayout` |
+//| `quickCommandsContainer` | LinearLayout | Holds suggestion buttons     | `android.widget.LinearLayout` |
+//| `historyContainer`       | LinearLayout | Holds past chat buttons      | `android.widget.LinearLayout` |
+//| `historySection`         | LinearLayout | Parent section for history   | `android.widget.LinearLayout` |
+//| `etMessage`              | EditText     | To type user message         | `android.widget.EditText`     |
+//| `btnSend`                | ImageButton  | Send message button          | `android.widget.ImageButton`  |
+//| `btnClearHistory`        | Button       | To clear history             | `android.widget.Button`       |
+//| `scrollView`             | ScrollView   | For scrolling chat to bottom | `android.widget.ScrollView`   |
+//| Variable              | Type               | Why declared                       | From library                           |
+//| --------------------- | ------------------ | ---------------------------------- | -------------------------------------- |
+//| `chatHistory`         | List<ChatMessage>  | Stores conversation list in memory | `java.util.List` `java.util.ArrayList` |
+//| `conversationContext` | StringBuilder      | Builds large chat context          | `java.lang.StringBuilder`              |
+//| `historyManager`      | ChatHistoryManager | Manages stored history             | Project class                          |
+//| `typingIndicator`     | TextView           | Shows "AI typing…" UI              | `android.widget.TextView`              |

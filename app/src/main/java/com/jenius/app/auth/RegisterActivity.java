@@ -1,15 +1,15 @@
 package com.jenius.app.auth;
-import androidx.appcompat.app.AppCompatActivity;
-import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity; //Base class for Activities with backward compatibility and modern UI support.
+import android.os.Bundle; // used to pass data b/w activities
 import android.widget.*;
 import com.google.firebase.auth.FirebaseAuth;
 import com.jenius.app.R;
 public class RegisterActivity extends AppCompatActivity {
-    EditText email, password;
+    EditText email, password; // allow input from users
     Button registerBtn;
     FirebaseAuth mAuth;
     @Override
-    protected void onCreate(Bundle savedInstanceState) {
+    protected void onCreate(Bundle savedInstanceState) { // acitivty start
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_register);
         mAuth = FirebaseAuth.getInstance();
@@ -34,4 +34,4 @@ public class RegisterActivity extends AppCompatActivity {
                     });
         });
     }
-}
+}

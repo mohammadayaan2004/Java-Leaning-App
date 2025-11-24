@@ -23,4 +23,6 @@ public class ChatMessage {
     public void setMessage(String message) {
         this.message = message;
     }
-}
+}
+//ChatMessage is a model class that stores one chat message with its text, type (user/AI/system), and timestamp. It helps the chat system manage and display messages properly inside the app.
+//

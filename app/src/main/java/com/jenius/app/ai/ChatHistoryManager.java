@@ -36,8 +36,7 @@ public class ChatHistoryManager {
         commands.add("What is exception handling?");
         commands.add("Explain multithreading");
         commands.add("What are Java collections?");
-        commands.add("How to debug Java code?");
         commands.add("Explain OOP concepts");
         return commands;
     }
-}
+}

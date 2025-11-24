@@ -475,3 +475,13 @@ public class QuestionBank {
         void onQuestionsGenerated(List<Question> questions);
     }
 }
+//| Function                              | Purpose                                      |
+//| ------------------------------------- | -------------------------------------------- |
+//| `generateQuestions`                   | Generate questions using Gemini AI        main     |
+//| `buildQuestionGenerationPrompt`       | Build instructions for AI                    |
+//| `parseQuestionsFromResponse`          | Convert AI text → Question objects           |
+//| `extractField`                        | Get specific structured values from text     |
+//| `generateAdditionalQuestions`         | Get remaining questions if AI gives fewer    |
+//| `getFallbackQuestions`                | Use default questions when AI fails          |
+//| `getPredefinedQuestionsForLearnTopic` | Use predefined questions for learning topics |
+//| `QuestionGenerationCallback`          | Return results back to the UI                |

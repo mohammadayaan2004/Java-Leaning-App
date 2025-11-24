@@ -11,7 +11,7 @@ import java.io.IOException
 object CodeCompiler {
     private val client = OkHttpClient()
     fun compileAndRun(code: String, callback: (String) -> Unit) {
-        val payload = JSONObject().apply {
+        val payload = JSONObject().apply { //Creates JSON body for API.
             put("script", code)
             put("language", "java")
             put("versionIndex", "4")
@@ -51,3 +51,22 @@ object CodeCompiler {
         })
     }
 }
+//Takes Java code typed by the user.
+//Packs that Java code into a JSON body.
+//Sends it to JDoodle API using OkHttp.
+//JDoodle compiles + runs the code.
+//JDoodle sends output/error.
+//Your app reads JSON output.
+//Shows result on your app screen using callback.
+
+
+//Library	                 Why imported	                   Functions/Keywords used
+//okhttp3.Call	         Represents the network call	     Used in onFailure, onResponse
+//okhttp3.Callback  	 Needed for async response	         Used when overriding onFailure, onResponse
+//okhttp3.OkHttpClient	 To make HTTP calls	                 OkHttpClient()
+//okhttp3.Request	     Build HTTP request	                 .url(), .post(), .build()
+//okhttp3.Response	     API response handler	              resp.body?.string()
+//toMediaTypeOrNull	     Convert string → MediaType	         Used to create JSON request type
+//toRequestBody	         Convert String → RequestBody	        Used for POST API body
+//JSONObject	         JSON body creation	                       put(), optString()
+//IOException	         Handle network errors	                  Used in onFailure

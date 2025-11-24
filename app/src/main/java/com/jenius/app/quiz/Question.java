@@ -40,4 +40,5 @@ public class Question {
     public void setExplanation(String explanation) { this.explanation = explanation; }
     public boolean isMCQ() { return type == TYPE_MCQ; }
     public boolean isCoding() { return type == TYPE_CODING; }
-}
+}
+//This page defines one model class named Question, which is used to store and manage quiz questions inside your app.

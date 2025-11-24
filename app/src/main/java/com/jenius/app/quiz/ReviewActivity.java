@@ -1,3 +1,8 @@
+//This file is also a Singleton, just like QuizDataHolder, but it stores quiz results, not questions.
+//
+//👉 It temporarily stores the user's quiz results
+//👉 So that your ResultActivity can access them
+//👉 Without passing large data through Intents
 package com.jenius.app.quiz;
 import android.graphics.Color;
 import android.os.Bundle;
@@ -210,4 +215,4 @@ public class ReviewActivity extends AppCompatActivity {
         card.addView(cardContent);
         return card;
     }
-}
+}

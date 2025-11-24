@@ -190,6 +190,7 @@ public class QuizActivity extends AppCompatActivity {
             btnSubmit.setEnabled(false);
             btnSubmit.setText("Evaluating...");
             com.jenius.app.ai.GeminiService.getInstance(this).evaluateCode(q.getQuestion(), userAnswer,
+
                     new com.jenius.app.ai.GeminiService.GeminiResponseCallback() {
                         @Override
                         public void onSuccess(String response) {
@@ -528,3 +529,18 @@ public class QuizActivity extends AppCompatActivity {
         }
     }
 }
+//✔ User's chosen answer
+//✔ Correct answer
+//✔ Whether they were correct
+//✔ Explanation
+//✔ Topic + difficulty
+//
+//This class bundles all that information together.
+
+//✔ User's chosen answer
+//✔ Correct answer
+//✔ Whether they were correct
+//✔ Explanation
+//✔ Topic + difficulty
+//
+//This class bundles all that information together.

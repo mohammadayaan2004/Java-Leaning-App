@@ -24,19 +24,20 @@ class IdeActivity : AppCompatActivity() {
                     System.out.println("Hello from Jenius IDE!");
                 }
             }
-            """.trimIndent()
+            """.trimIndent() //removes left indentation
         )
         runButton.setOnClickListener {
             val code = codeEditor.text.toString()
             outputView.text = "Running..."
-            CodeCompiler.compileAndRun(code) { result ->
-                runOnUiThread {
+            CodeCompiler.compileAndRun(code) { result -> // result from jdoodle
+                runOnUiThread { //API RUNS on background thread
                     outputView.text = result
                 }
             }
         }
         clearButton.setOnClickListener {
             codeEditor.setText("")
+            outputView.setText("")
         }
     }
-}
+}
